@@ -1,0 +1,35 @@
+# Python & virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Prometheus & Grafana local runtime data / binaries
+data/
+prometheus-*.windows-amd64/
+grafana-*/
+*.exe
+*.zip
+*.tar.gz
+
+# Logs & local DB
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
